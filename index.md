@@ -155,6 +155,7 @@ li::marker {
 </div>
 
 ## Preprints
+- **Malliavin-Kontsevich-Suhov measures on the disk and the crossing probability for Brownian loop soup**<br><span class="pub-meta">Gefei Cai and Yifan Gao. [arXiv:2612.08603](https://arxiv.org/abs/2612.08603), 12 pages.</span>
 - **Critical one-arm probabilities for metric-graph loop soups in dimensions d ≥ 3**<br><span class="pub-meta">Yifan Gao. [arXiv:2611.06298](https://arxiv.org/abs/2611.06298), 44 pages.</span>
 - **On loop-soup clusters in three dimensions and higher**<br><span class="pub-meta">Yifan Gao. [arXiv:2610.38510](https://arxiv.org/abs/2610.38510), 52 pages, 1 figure.</span>
 - **Generalized intersection exponents and local cut points for three-dimensional Brownian loop soup**<br><span class="pub-meta">Yifan Gao, Ruixuan Li, and Xinyi Li. [arXiv:2605.17494](https://arxiv.org/pdf/2605.17494), 24 pages.</span>
