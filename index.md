@@ -155,16 +155,17 @@ li::marker {
 </div>
 
 ## Preprints
+- **Capacity criteria for hitting probabilities with applications to Brownian loop soups and SLE**<br><span class="pub-meta">Yifan Gao, Haoyu Liu, and Zijie Zhuang. [arXiv:2612.44545](https://arxiv.org/abs/2612.44545), 66 pages, 12 figures.</span>
 - **Malliavin-Kontsevich-Suhov measures on the disk and the crossing probability for Brownian loop soup**<br><span class="pub-meta">Gefei Cai and Yifan Gao. [arXiv:2612.08603](https://arxiv.org/abs/2612.08603), 12 pages.</span>
 - **Critical one-arm probabilities for metric-graph loop soups in dimensions d ≥ 3**<br><span class="pub-meta">Yifan Gao. [arXiv:2611.06298](https://arxiv.org/abs/2611.06298), 44 pages.</span>
 - **On loop-soup clusters in three dimensions and higher**<br><span class="pub-meta">Yifan Gao. [arXiv:2610.38510](https://arxiv.org/abs/2610.38510), 52 pages, 1 figure.</span>
 - **Generalized intersection exponents and local cut points for three-dimensional Brownian loop soup**<br><span class="pub-meta">Yifan Gao, Ruixuan Li, and Xinyi Li. [arXiv:2605.17494](https://arxiv.org/pdf/2605.17494), 24 pages.</span>
 - **One-arm probabilities for the two-dimensional metric-graph and discrete Gaussian free field**<br><span class="pub-meta">Yijie Bi, Yifan Gao, and Xinyi Li. [arXiv:2603.25400](https://arxiv.org/pdf/2603.25400), 24 pages.</span>
 - **Arm events in critical planar loop soups**<br><span class="pub-meta">Yijie Bi, Yifan Gao, Pierre Nolin, and Wei Qian. [arXiv:2509.25024](https://arxiv.org/abs/2509.25024), 20 pages, 3 figures.</span>
-- **Non-existence of several random fractals in the Brownian motion and the Brownian loop soup**<br><span class="pub-meta">Yifan Gao, Xinyi Li, Runsheng Liu, and Wei Qian. *Ann. Probab.* (to appear), [arXiv:2507.20324](https://arxiv.org/abs/2507.20324), 46 pages, 7 figures.</span>
-- **Up-to-constants estimates of four-arm events for simple conformal loop ensemble**<br><span class="pub-meta">Yifan Gao, Pierre Nolin, and Wei Qian. [arXiv:2504.06202](https://arxiv.org/abs/2504.06202), 36 pages, 12 figures.</span>
+- **Non-existence of several random fractals in Brownian motion and Brownian loop soup**<br><span class="pub-meta">Yifan Gao, Xinyi Li, Runsheng Liu, and Wei Qian. *Ann. Probab.* (to appear), [arXiv:2507.20324](https://arxiv.org/abs/2507.20324), 48 pages, 8 figures.</span>
+- **Up-to-constants estimates on four-arm events for simple conformal loop ensemble**<br><span class="pub-meta">Yifan Gao, Pierre Nolin, and Wei Qian. [arXiv:2504.06202](https://arxiv.org/abs/2504.06202), 36 pages, 12 figures.</span>
 - **A boundary Harnack principle and its application to analyticity of 3D Brownian intersection exponents**<br><span class="pub-meta">Yifan Gao, Xinyi Li, Yifan Li, Runsheng Liu, and Xiangyi Liu. [arXiv:2411.14921](https://arxiv.org/abs/2411.14921), 49 pages, 5 figures.</span>
-- **Percolation of discrete GFF in dimension two II. Connectivity properties of two-sided level sets**<br><span class="pub-meta">Yifan Gao, Pierre Nolin, and Wei Qian. [arXiv:2409.16273](https://arxiv.org/abs/2409.16273), 71 pages, 8 figures.</span>
+- **Percolation of discrete GFF in dimension two II. Connectivity properties of two-sided level sets**<br><span class="pub-meta">Yifan Gao, Pierre Nolin, and Wei Qian. [arXiv:2409.16273](https://arxiv.org/abs/2409.16273), 71 pages, 9 figures.</span>
 - **Percolation of discrete GFF in dimension two I. Arm events in the random walk loop soup**<br><span class="pub-meta">Yifan Gao, Pierre Nolin, and Wei Qian. [arXiv:2409.16230](https://arxiv.org/abs/2409.16230), 50 pages, 5 figures.</span>
 
 ## Publications
@@ -177,7 +178,7 @@ li::marker {
 
 ## Coauthors
 
-Yijie Bi, [Gefei Cai](https://gefei-cai.github.io/), [Hang Du](https://hangdu2000.github.io/MyHomePage/), Ruixuan Li, [Xinyi Li](http://faculty.bicmr.pku.edu.cn/~xinyili/), Yifan Li, Runsheng Liu, Xiangyi Liu, [Pierre Nolin](https://www.cityu.edu.hk/stfprofile/bpmnolin.htm), Petr Panov, [Wei Qian](https://qian.perso.math.cnrs.fr/), [Daisuke Shiraishi](https://kdb.iimc.kyoto-u.ac.jp/profile/en.f6a26c885ba820ce.html), [Fuxi Zhang](https://www.math.pku.edu.cn/teachers/zhangfxi/eindex.htm), [Zijie Zhuang](https://zijie123123.github.io/).
+Yijie Bi, [Gefei Cai](https://gefei-cai.github.io/), [Hang Du](https://hangdu2000.github.io/MyHomePage/), Ruixuan Li, [Xinyi Li](http://faculty.bicmr.pku.edu.cn/~xinyili/), Yifan Li, [Haoyu Liu](https://lhy0629.github.io/), Runsheng Liu, Xiangyi Liu, [Pierre Nolin](https://www.cityu.edu.hk/stfprofile/bpmnolin.htm), Petr Panov, [Wei Qian](https://qian.perso.math.cnrs.fr/), [Daisuke Shiraishi](https://kdb.iimc.kyoto-u.ac.jp/profile/en.f6a26c885ba820ce.html), [Fuxi Zhang](https://www.math.pku.edu.cn/teachers/zhangfxi/eindex.htm), [Zijie Zhuang](https://zijie123123.github.io/).
 
 
 ## Talks
